@@ -262,8 +262,11 @@ export abstract class Node {
     return { minX, minY, maxX, maxY }
   }
 
-  // 判断世界坐标点是否命中节点矩形（逆变换后检查是否落在 0,0,w,h 内）
+  // 判断世界坐标点是否命中节点矩形（逆变换后检查是否落在 0,0,w,h 内）。
+  // 隐藏节点（折叠子树等场景）不参与命中：渲染跳过（Renderer），点击分发同样跳过，
+  // 否则折叠后残留原位的隐藏节点会截获点击，命中一个看不见的节点
   hitTest(worldX: number, worldY: number) {
+    if (!this.visible) return false
     const local = this.localTransformInverse.transformPoint({ x: worldX, y: worldY })
     return local.x >= 0 && local.x <= this.width && local.y >= 0 && local.y <= this.height
   }
@@ -271,6 +274,8 @@ export abstract class Node {
 
   // 在父坐标系内查找命中的最上层节点（子节点绘制在上层，倒序优先检测）
   hitNode(px: number, py: number): Node | null {
+    // 隐藏节点整棵短路：自身与子孙都不响应点击（与渲染可见性一致）
+    if (!this.visible) return null
     // 子节点的父系 = 自身本地系，先把点逆变换成自身本地坐标再传给子节点
     const selfLocal = this.localTransformInverse.transformPoint({ x: px, y: py })
     for (let i = this.children.length - 1; i >= 0; i--) {

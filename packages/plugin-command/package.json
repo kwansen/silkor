@@ -1,6 +1,6 @@
-{
+﻿{
   "name": "@silkor/plugin-command",
-  "version": "0.1.2",
+  "version": "1.0.0",
   "description": "silkor 官方命令插件：画布命令的注册、分发与执行",
   "keywords": [
     "canvas",
@@ -35,7 +35,7 @@
     "build": "tsc -p tsconfig.json"
   },
   "peerDependencies": {
-    "@silkor/core": "^0.1.1"
+    "@silkor/core": "^1.0.0"
   },
   "devDependencies": {
     "@silkor/core": "workspace:*",

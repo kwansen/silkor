@@ -1,5 +1,16 @@
 # @silkor/plugin-command
 
+## 1.0.0
+
+### Major Changes
+
+- [`e0fa133`](https://github.com/kwansen/silkor/commit/e0fa1337a00102340e7d06f83ccd06e1f1fde36c) Thanks [@NEXINEW](https://github.com/NEXINEW)! - fix: 隐藏节点（visible=false）不再参与命中测试，与渲染可见性对齐——修复折叠后残留原位的隐藏节点截获点击、导致可见节点点击无激活样式的问题；同时将官方插件与 preset 对 @silkor/core（preset 亦含各插件包）的依赖改为 peerDependencies，保证消费方共享同一份包实例，消除双实例导致的类型/运行时冲突
+
+### Patch Changes
+
+- Updated dependencies [[`e0fa133`](https://github.com/kwansen/silkor/commit/e0fa1337a00102340e7d06f83ccd06e1f1fde36c)]:
+  - @silkor/core@1.0.0
+
 ## 0.1.2
 
 ### Patch Changes

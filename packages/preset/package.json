@@ -36,7 +36,8 @@
     "build": "tsc -p tsconfig.json",
     "dev": "tsc -p tsconfig.json --watch"
   },
-  "dependencies": {
+  "devDependencies": {
+    "typescript": "~6.0.2",
     "@silkor/core": "workspace:*",
     "@silkor/plugin-clipboard": "workspace:*",
     "@silkor/plugin-command": "workspace:*",
@@ -47,7 +48,15 @@
     "@silkor/plugin-text-editor": "workspace:*",
     "@silkor/plugin-viewport": "workspace:*"
   },
-  "devDependencies": {
-    "typescript": "~6.0.2"
+  "peerDependencies": {
+    "@silkor/core": "^0.1.1",
+    "@silkor/plugin-clipboard": "^0.1.1",
+    "@silkor/plugin-command": "^0.1.1",
+    "@silkor/plugin-exporter": "^0.1.1",
+    "@silkor/plugin-history": "^0.1.1",
+    "@silkor/plugin-interaction": "^0.1.1",
+    "@silkor/plugin-selection": "^0.1.1",
+    "@silkor/plugin-text-editor": "^0.1.1",
+    "@silkor/plugin-viewport": "^0.1.1"
   }
 }

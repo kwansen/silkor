@@ -35,10 +35,11 @@
   "scripts": {
     "build": "tsc -p tsconfig.json"
   },
-  "dependencies": {
-    "@silkor/core": "workspace:*"
+  "peerDependencies": {
+    "@silkor/core": "^0.1.1"
   },
   "devDependencies": {
+    "@silkor/core": "workspace:*",
     "typescript": "~6.0.2"
   }
 }

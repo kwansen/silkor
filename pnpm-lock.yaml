@@ -28,87 +28,79 @@ importers:
         version: 6.0.3
 
   packages/plugin-clipboard:
-    dependencies:
+    devDependencies:
       '@silkor/core':
         specifier: workspace:*
         version: link:../core
-    devDependencies:
       typescript:
         specifier: ~6.0.2
         version: 6.0.3
 
   packages/plugin-command:
-    dependencies:
+    devDependencies:
       '@silkor/core':
         specifier: workspace:*
         version: link:../core
-    devDependencies:
       typescript:
         specifier: ~6.0.2
         version: 6.0.3
 
   packages/plugin-exporter:
-    dependencies:
+    devDependencies:
       '@silkor/core':
         specifier: workspace:*
         version: link:../core
-    devDependencies:
       typescript:
         specifier: ~6.0.2
         version: 6.0.3
 
   packages/plugin-history:
-    dependencies:
+    devDependencies:
       '@silkor/core':
         specifier: workspace:*
         version: link:../core
-    devDependencies:
       typescript:
         specifier: ~6.0.2
         version: 6.0.3
 
   packages/plugin-interaction:
-    dependencies:
+    devDependencies:
       '@silkor/core':
         specifier: workspace:*
         version: link:../core
-    devDependencies:
       typescript:
         specifier: ~6.0.2
         version: 6.0.3
 
   packages/plugin-selection:
-    dependencies:
+    devDependencies:
       '@silkor/core':
         specifier: workspace:*
         version: link:../core
-    devDependencies:
       typescript:
         specifier: ~6.0.2
         version: 6.0.3
 
   packages/plugin-text-editor:
-    dependencies:
+    devDependencies:
       '@silkor/core':
         specifier: workspace:*
         version: link:../core
-    devDependencies:
       typescript:
         specifier: ~6.0.2
         version: 6.0.3
 
   packages/plugin-viewport:
-    dependencies:
+    devDependencies:
       '@silkor/core':
         specifier: workspace:*
         version: link:../core
-    devDependencies:
       typescript:
         specifier: ~6.0.2
         version: 6.0.3
 
   packages/preset:
-    dependencies:
+    devDependencies:
       '@silkor/core':
         specifier: workspace:*
         version: link:../core
@@ -136,7 +128,6 @@ importers:
       '@silkor/plugin-viewport':
         specifier: workspace:*
         version: link:../plugin-viewport
-    devDependencies:
       typescript:
         specifier: ~6.0.2
         version: 6.0.3

@@ -1,5 +1,12 @@
 # @silkor/plugin-command
 
+## 0.1.2
+
+### Patch Changes
+
+- Updated dependencies [[`fbe1525`](https://github.com/kwansen/silkor/commit/fbe15252244c8022e5d6c71a9f67501a587bdfd6)]:
+  - @silkor/core@0.1.2
+
 ## 0.1.1
 
 ### Patch Changes
